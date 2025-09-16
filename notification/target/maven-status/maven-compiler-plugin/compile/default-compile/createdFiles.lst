@@ -1,0 +1,4 @@
+ru\krainet\notification\NotificationApplication.class
+ru\krainet\notification\controller\NotifyController$NotifyRequest.class
+ru\krainet\notification\service\EmailService.class
+ru\krainet\notification\controller\NotifyController.class
